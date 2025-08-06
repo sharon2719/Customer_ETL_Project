@@ -1,0 +1,21 @@
+CustomerID,FirstName,LastName,City,PolicyStatus
+1001,John,Smith,New York,Active
+1002,Jane,Doe,Los Angeles,Active
+1003,Peter,Jones,chicago,Inactive
+1004,Mary,Williams,London,Active
+1005,Robert,Brown,New York,Lapsed
+1006,Jessica,Davis,Paris,Active
+1007,Michael,Miller,tokyo,Active
+1008,Sarah,Wilson,New York,Active
+1009,David,Moore,Sydney,Inactive
+1010,Laura,Taylor,Berlin,Active
+1001,John,Smith,new york,Active
+1011,James,Anderson,Toronto,Active
+1012,Olivia,White,chicago,Active
+1013,Daniel,Hall,New York,Lapsed
+1014,Sophia,Martin,London,Active
+1004,Mary,Williams,london,Inactive
+1015,Ethan,Garcia,Paris,Active
+1016,Ava,Rodriguez,tokyo,Active
+1017,Noah,Lopez,New York,Active
+1018,Isabella,Perez,Sydney,Lapsed
